@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    overflow-x: hidden;
+    height: 100%;
+}
+
+.image1 {
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+    opacity: 0.8;
+}
+
+
+nav {
+    position: fixed;
+    top: 0px;
+    left: 0;
+    width: 100%;
+    background-color: blanchedalmond;
+    border: 1px solid black;
+    border-top: 0px;
+    height: 80px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.open-sidebar-button {
+    display: block; 
+    font-size: 28px;
+    cursor: pointer;
+    text-align: top;
+    margin-left: 15px;
+    position: fixed; 
+    left: 20px;
+    top: 20px;
+    color: black; 
+    z-index: 60;
+    animation: fadeIn 1s ease-in-out forwards;
+    animation-delay: 0.8s;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.nav-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 250px;
+    height: 100vh;
+    background-color: blanchedalmond;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-top: 20px;
+    transition: left 0.3s ease-in-out;
+    z-index: 70;
+}
+
+a:hover {
+    background-color: rgb(98, 98, 6);
+}
+
+#close-sidebar-button {
+    display: absolute;
+    font-size: 24px;
+    cursor: pointer;
+    text-align: top ;
+    padding: 0px 0px 20px;
+}
+
+.menu-checkbox {
+    display: none;
+}
+
+.menu-checkbox:checked~.nav-menu {
+    left: 0;
+}
+
+.nav-menu ul {
+    list-style: none;
+    padding: 0;
+    position: relative;
+    top:30px;
+}
+
+.nav-menu ul li {
+    padding: 15px 40px 10px;
+    text-align: left;
+    transition: background-color 150ms ease;
+}
+
+a:hover {
+    background-color: rgb(98, 98, 6);
+}
+
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    display: block;
+}
+
+
+.login-container {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid black;
+    width: 500px;
+    height: 400px;
+    background-color: bisque;
+    border-radius: 24px;
+    z-index: 1;
+}
+
+.login-container p {
+    font-size: 35px;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    bottom: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+    color: rgb(14, 81, 14);
+}
+
+.loginbox {
+    position: absolute;
+    top: 28px;
+    margin: 10px;
+    position: relative;
+}
+
+.loginbox label {
+    position: absolute;
+    transform: transateY(-50%);
+    top: 35%;
+    left: 15px;
+    pointer-events: none;
+    color: rgb(218, 223, 223);
+    padding: 1 5px;
+    transition: 0.5s;
+    font-size: 16px;
+}
+
+.loginbox input {
+    width: 360px;
+    height: 60px;
+    color: #fff;
+    font-size: 16px;
+    padding: 0 15px;
+    border: 1.2px solid rgb(220, 223, 223);
+    background: rgb(63, 101, 37);
+    outline: none;
+    border-radius: 8px;
+}
+
+.loginbox input:valid~label {
+    top: 0;
+    font-size: 14px;
+}
+
+.button-container {
+    position: relative;
+    left: 170px;
+    display:flexbox;
+    justify-content:center;
+    width: 100%;
+    padding-top: 40px;
+}
+
+#login, #signup {
+    flex: 1;
+    background-color: rgb(63, 101, 37);
+    width: 150px;
+    border: none;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+#login{
+    border-radius:15px;
+}
+
+#signup {
+    text-decoration: none;
+    background-color: bisque;
+}
+
+@media (max-width: 600px) {
+
+    .image1 {
+        margin: 0;
+        padding: 0;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        height: 100%;
+        position: fixed;
+    }
+
+    #close-sidebar-button {
+        position: absolute;
+        top: 20px;
+        left: 10px;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        padding-left: 20px;
+    }
+
+
+    .login-container {
+        top: 10%;
+        transform: translate(-50%, -50%);
+        height: 460px;
+        width: 350px;
+        margin-top: 250px;
+    }
+
+    .loginbox {
+        top: -15%;
+        left: 2%;
+    }
+
+    .button-container {
+        position: absolute;
+        left: 93px;
+        top: 250px;
+    }
+
+    .loginbox input {
+        width: 250px;
+    }
+
+    .menu-checkbox:checked~.login-container {
+        display: none;
+    }
+}

@@ -1,0 +1,101 @@
+.signupwrapper {
+    background: bisque;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    height: 460px;
+    width: 500px;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.signupwrapper b{
+    position: relative;
+    bottom:18px;
+    font-size: 30px;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+    color: rgb(14, 81, 14);
+}
+
+.textcontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.input_area {
+    width: 80%;
+    margin-bottom: 0;
+    padding: 12px;
+    border-radius: 9px;
+    background: rgb(46, 109, 46);
+    border-color: grey;
+    transform: transateY(-50%);
+    transition: 0.5s;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    color:aliceblue ;
+}
+
+.loginpage {
+    position: absolute;
+    left: 122px;
+    top: 310px;
+    margin-top: 25px;
+    padding:10px;
+    border-radius: 8px;
+    min-width: 250px;
+    max-width: 300px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+}
+    
+
+.signupbtn {
+    margin: 18px auto;
+    display: block;
+    padding: 10px 30px;
+    background-color: rgb(189, 158, 122);
+    color: rgb(245, 238, 228);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.genderbtn {
+    display: flex;
+    border-color: grey;
+    padding: 9px;
+    border-radius: 13px;
+    font-size: 15px;
+    gap: 13px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+    
+    .signupwrapper {
+        background: bisque;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        height: 460px;
+        width: 380px;
+        border-radius: 15px;
+        padding: 30px;
+    }
+
+    .loginpage {
+        position: absolute;
+        left: 69px;
+        top: 320px;
+    }
+}
