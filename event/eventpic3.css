@@ -1,0 +1,158 @@
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #c2e7d5;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+
+.maincontent-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 20px;
+}
+
+.event-pic3 {
+    text-align: center;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.event-pic3 img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    position: absolute;
+    top: 30%;
+    left: 30%;
+}
+
+.event-pic3 p {
+    font-size: 20px;
+    font-weight: bold ;
+    max-width: 50% ;
+    position: absolute;
+    top: 80%;
+    left: 15%;
+    font-family: Arial, sans-serif;
+}
+
+.join-event {
+    position: absolute;
+    top: 40%;
+    right: 15%; 
+    transform: translateY(-50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.join-event h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.join-event input[type="text"], .join-event select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.join-event label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.join-button {
+    display: block;
+    width: 100%; 
+    text-align: center;
+    font-size: 16px;
+}
+
+.join-button:hover {
+    background-color: #45a049;
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    
+    .event-pic3 {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        position: relative;
+    }
+
+    .event-pic3 img {
+        width: 100%; 
+        height: 190px ;
+        position: relative;
+        left: auto;
+        top: auto;
+        margin-top: 100px;
+        margin-bottom: 10px;
+    }
+
+    .event-pic3 p {
+        font-size: 16px;
+        text-align: center;
+        max-width: 90%;
+        position: relative;
+        left: auto;
+        top: auto;
+    }
+
+
+    .join-event {
+        position: relative;
+        width: 90%;
+        top: auto;
+        right: auto;
+        transform: none;
+        margin: 20px auto;
+        margin-top: 100px;
+    }
+
+    .join-event h2 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+  
+    .open-sidebar-button {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        font-size: 24px;
+    }
+
+   
+    .nav-menu {
+        width: 80%;
+    }
+
+    .event-description {
+        font-size: 14px; 
+        max-width: 100%; 
+        padding: 10px;
+    }
+}
